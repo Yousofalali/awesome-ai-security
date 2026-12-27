@@ -317,6 +317,8 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Passlet](https://github.com/ParetoSecurity/passlet) - _Short-lived, scoped GitHub credentials for coding agents. The agent requests named repositories and permissions, a person approves each new grant with Touch ID on a Mac, and the agent receives a GitHub token for git and gh that typically expires in eight hours. Parent tokens, refresh tokens and client secrets stay in the Mac's user-presence-protected Keychain. Agents can run on the same Mac or on Linux over a forwarded SSH socket or Tailscale. Audit log without credentials, Claude Code and Codex plugins. MIT._
 * [virtx](https://github.com/brekkylab/virtx) - _Open-source microVM sandbox for AI agents. Each sandbox is a Linux VM with its own kernel, on Linux, macOS (Apple silicon) and Windows 11, with no Docker or daemon and outbound network access you can switch off._
 
+* [QAT](https://github.com/Yousofalali/qat) - _Open-source agent flight recorder and scope lock: a signed capability defines what an agent may touch, a tamper-evident Merkle-DAG records what it did, and portable `.qat-proof` bundles verify and replay offline. Rust, Apache-2.0; v2.6.0. Maintainer-run benchmark only; external audit not performed._
+
 ### MCP Security
 * [Awesome-MCP-Security](https://github.com/Puliczek/awesome-mcp-security) - _Everything you need to know about Model Context Protocol (MCP) security._
 * [secure-mcp-gateway](https://github.com/enkryptai/secure-mcp-gateway) - _This Secure MCP Gateway is built with authentication, automatic tool discovery, caching, and guardrail enforcement._
